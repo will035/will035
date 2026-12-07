@@ -4,7 +4,7 @@
 <rect width="800" height="405" rx="14" fill="#0d1513"/>
 <g font-family="ui-monospace,monospace">
 <text x="25" y="31" font-size="18" fill="#e7f4ea">CONTRIBUTION SKYLINE</text>
-<text x="25" y="57" font-size="15" fill="#afc2b6">2025-12-07  /  2026-12-06</text>
+<text x="25" y="57" font-size="15" fill="#afc2b6">2025-12-07  /  2026-12-07</text>
 <polygon points="39.00,171.00 51.00,170.00 51.00,172.00 39.00,173.00" fill="#182820"/>
 <polygon points="44.00,165.00 51.00,170.00 51.00,172.00 44.00,167.00" fill="#15221b"/>
 <polygon points="32.00,166.00 44.00,165.00 51.00,170.00 39.00,171.00" fill="#23352d"/>
@@ -1100,6 +1100,9 @@
 <polygon points="715.00,111.20 727.00,110.20 727.00,112.20 715.00,113.20" fill="#182820"/>
 <polygon points="720.00,105.20 727.00,110.20 727.00,112.20 720.00,107.20" fill="#15221b"/>
 <polygon points="708.00,106.20 720.00,105.20 727.00,110.20 715.00,111.20" fill="#23352d"/>
+<polygon points="723.00,117.20 735.00,116.20 735.00,118.20 723.00,119.20" fill="#182820"/>
+<polygon points="728.00,111.20 735.00,116.20 735.00,118.20 728.00,113.20" fill="#15221b"/>
+<polygon points="716.00,112.20 728.00,111.20 735.00,116.20 723.00,117.20" fill="#23352d"/>
 <text x="25" y="267" font-size="29" fill="#e8f5ec">30</text>
 <text x="25" y="291" font-size="15" fill="#afc2b6">Contributions</text>
 <text x="290" y="267" font-size="29" fill="#e8f5ec">22</text>
